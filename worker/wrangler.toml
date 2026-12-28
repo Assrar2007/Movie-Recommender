@@ -1,0 +1,7 @@
+name = "cinesuggest-tmdb"
+main = "index.js"
+compatibility_date = "2025-10-01"
+
+# Secrets (never put these in this file):
+#   npx wrangler secret put TMDB_TOKEN
+#   npx wrangler secret put ALLOWED_ORIGIN
